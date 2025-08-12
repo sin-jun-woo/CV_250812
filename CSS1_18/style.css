@@ -1,0 +1,15 @@
+/* .container 클래스를 가진 모든 HTML 요소에 적용될 스타일입니다. */
+.container {
+  /* 글자 크기를 50픽셀로 설정합니다. */
+  font-size: 50px;
+}
+
+/* .container 요소의 내용(content) 바로 '앞(before)'에 가상 요소를 생성하고 스타일을 적용합니다. */
+/* 이 가상 요소는 HTML에 실제로 존재하지 않지만 CSS를 통해 추가할 수 있습니다. */
+.container::before {
+  /* content 속성은 ::before, ::after 가상 요소에 필수적이며, 삽입할 내용을 지정합니다. */
+  /* 여기서는 '*' 문자를 삽입합니다. */
+  content: "*";
+  /* 삽입된 내용('*')의 색상을 빨간색으로 설정합니다. */
+  color: red;
+}

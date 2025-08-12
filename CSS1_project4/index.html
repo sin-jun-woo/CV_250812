@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!-- 이 문서가 HTML5 표준에 따라 작성되었음을 브라우저에 알립니다. -->
+<html lang="en">
+  <!-- HTML 문서의 최상위 요소입니다. 콘텐츠가 한국어이므로 lang="ko"로 변경하는 것이 좋습니다. -->
+  <head>
+    <!-- <head> 태그는 문서의 메타데이터(정보)를 담는 영역으로, 브라우저 화면에 직접 표시되지 않습니다. -->
+    <meta charset="UTF-8" />
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글과 같은 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 모바일 기기 등 다양한 화면 크기에서 페이지가 잘 보이도록 뷰포트를 설정합니다. -->
+    <title>Document</title>
+    <!-- 브라우저 탭에 표시될 페이지의 제목입니다. "1주년 이벤트"처럼 구체적으로 작성하는 것이 좋습니다. -->
+
+    <!-- Google Fonts를 사용하기 위한 설정입니다. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <!-- 폰트 서버와의 연결을 미리 설정하여 로딩 속도를 높입니다. -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- 폰트 파일이 저장된 서버와의 연결을 미리 설정합니다. -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR&display=swap"
+    />
+    <!-- 'Noto Sans KR' 웹 폰트를 불러옵니다. -->
+
+    <link rel="stylesheet" href="./style.css" />
+    <!-- 이 HTML 파일에 적용할 스타일이 정의된 외부 CSS 파일(style.css)을 연결합니다. -->
+  </head>
+  <body>
+    <!-- <body> 태그는 웹페이지에 실제로 보이는 모든 콘텐츠를 담는 영역입니다. -->
+
+    <!-- 'poster' 클래스를 가진 div 요소입니다. 이벤트 포스터 전체를 감싸는 컨테이너 역할을 합니다. -->
+    <!-- style 속성을 사용하여 CSS를 HTML에 직접 작성(인라인 스타일)했습니다. -->
+    <!-- 유지보수 및 코드 분리를 위해 이 스타일은 style.css 파일로 옮기는 것이 좋습니다. -->
+    <div
+      class="poster"
+      style="
+        background-image: url('https://storage.googleapis.com/codingvalley/src/CSS_p4_bg.jpg');
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <!-- <h1> 태그는 가장 중요한 제목을 나타냅니다. 'title' 클래스로 스타일을 지정할 수 있습니다. -->
+      <h1 class="title">1주년 이벤트</h1>
+
+      <!-- 'content' 클래스를 가진 div로, 이벤트 내용을 묶어줍니다. -->
+      <div class="content">
+        <!-- <p> 태그는 문단을 나타냅니다. -->
+        <p>코딩을 사랑하는 여러분을 위한</p>
+        <!-- <h2> 태그는 두 번째로 중요한 제목을 나타냅니다. -->
+        <h2>아메리카노 2 + 1</h2>
+      </div>
+
+      <!-- <img> 태그는 이미지를 삽입합니다. -->
+      <!-- src: 이미지 파일의 경로입니다. -->
+      <!-- alt: 이미지를 불러올 수 없을 때 대신 표시될 텍스트이며, 스크린 리더 사용자에게 정보를 제공합니다. -->
+      <!-- style.css 파일에 .coffee 선택자가 있지만, 이 img 태그들에는 'coffee' 클래스가 없어 스타일이 적용되지 않습니다. -->
+      <img
+        src="https://storage.googleapis.com/codingvalley/src/CSS_p4_coffee.png"
+        alt="coffee"
+      />
+      <img
+        src="https://storage.googleapis.com/codingvalley/src/CSS_p4_coffee.png"
+        alt="coffee"
+      />
+      <img
+        src="https://storage.googleapis.com/codingvalley/src/CSS_p4_coffee.png"
+        alt="coffee"
+      />
+
+      <!-- 'price' 클래스를 가진 문단으로, 가격 정보를 표시합니다. -->
+      <p class="price">S 2.5 R 3.0 L 3.5</p>
+
+      <!-- 'time' 클래스를 가진 div로, 행사일 정보를 묶어줍니다. -->
+      <div class="time">
+        <!-- <p> 태그에 인라인 스타일로 글자색을 빨간색으로 지정했습니다. -->
+        <!-- 이 스타일 역시 style.css 파일로 옮기는 것이 좋습니다. -->
+        <p style="color: red">행사일 : 5월 18일</p>
+      </div>
+    </div>
+  </body>
+</html>

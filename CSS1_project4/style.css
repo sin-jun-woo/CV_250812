@@ -1,0 +1,102 @@
+/* body 태그에 적용될 기본 스타일입니다. 페이지 전체의 기본 글꼴을 설정합니다. */
+body {
+  /* 글꼴을 'Noto Sans KR'로 설정합니다. 만약 이 폰트가 없으면, 시스템의 기본 sans-serif 글꼴을 사용합니다. */
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+/* 'poster' 클래스를 가진 요소에 적용될 스타일입니다. */
+.poster {
+  /* 내부 텍스트를 가운데 정렬합니다. */
+  text-align: center;
+  /* 요소의 안쪽 여백을 모든 방향으로 20px 설정합니다. */
+  padding: 20px;
+}
+
+/* 'poster' 클래스 내부에 있는 모든 <p> 태그에 적용됩니다. */
+.poster p {
+  /* 글자를 기울임꼴(oblique)로 표시합니다. italic과 비슷하지만, 폰트가 기울임체를 지원하지 않을 경우 브라우저가 인위적으로 기울입니다. */
+  font-style: oblique;
+}
+
+/* 'title' 클래스를 가진 요소에 적용될 스타일입니다. (h1 태그) */
+.title {
+  /* 글자 굵기를 600으로 설정합니다. (normal=400, bold=700) */
+  font-weight: 600;
+  /* 요소의 아래쪽 바깥 여백을 0으로 설정하여 다음 요소와의 간격을 없앱니다. */
+  margin-bottom: 0;
+}
+
+/* 'content' 클래스를 가진 요소에 적용될 스타일입니다. (이벤트 내용 div) */
+.content {
+  /* 글자 크기를 브라우저 기본값보다 한 단계 큰 'large'로 설정합니다. */
+  font-size: large;
+  /* 요소의 바깥 여백을 모든 방향으로 10px 설정합니다. */
+  margin: 10px;
+}
+
+/* 'content' 클래스 내부에 있는 <p> 태그에 적용됩니다. */
+.content p {
+  /* 글자 크기를 부모 요소(.content)의 글자 크기(large)와 동일하게 설정합니다. */
+  font-size: inherit;
+  /* 글자 색상을 회색으로 설정합니다. */
+  color: gray;
+}
+
+/* 'content' 클래스 내부에 있는 <h2> 태그에 적용됩니다. */
+.content h2 {
+  /* 글자 크기를 부모 요소(.content)의 글자 크기(large)와 동일하게 설정합니다. */
+  font-size: inherit;
+}
+
+/* 'time' 클래스를 가진 요소에 적용될 스타일입니다. (행사일 정보 div) */
+.time {
+  /* 글꼴을 부모 요소(.poster -> body)로부터 상속받습니다. ('Noto Sans KR') */
+  font-family: inherit;
+  /* 배경색을 하늘색(skyblue)으로 설정합니다. */
+  background-color: skyblue;
+  /* 테두리를 3px 두께의 점선(dotted) 형태의 steelblue 색상으로 설정합니다. */
+  border: 3px dotted steelblue;
+  /* 테두리의 모서리를 20px만큼 둥글게 만듭니다. */
+  border-radius: 20px;
+  /* 바깥 여백을 20px 설정합니다. */
+  margin: 20px;
+  /* 안쪽 여백을 10px 설정합니다. */
+  padding: 10px;
+  /* 글자 굵기를 700(bold)으로 설정합니다. */
+  font-weight: 700;
+}
+
+/* 'time' 클래스 내부에 있는 <p> 태그에 적용됩니다. */
+.time p {
+  /* 글자 색상을 보라색(purple)으로 설정합니다. */
+  /* 참고: index.html 파일에서 인라인 스타일(style="color: red")로 빨간색을 지정했기 때문에, 이 보라색 스타일은 적용되지 않습니다. 인라인 스타일이 우선순위가 더 높습니다. */
+  color: purple;
+}
+
+/* 'price' 클래스를 가진 요소에 적용될 스타일입니다. (가격 정보 p 태그) */
+.price {
+  /* 글자 색상을 남색(navy)으로 설정합니다. */
+  color: navy;
+  /* 글자 굵기를 900으로 설정하여 매우 굵게 표시합니다. */
+  font-weight: 900;
+  /* 글꼴을 부모 요소로부터 상속받습니다. */
+  font-family: inherit;
+  /* 글자 크기를 18px로 설정합니다. */
+  font-size: 18px;
+  /* 바깥 여백을 0으로 설정합니다. */
+  margin: 0;
+}
+
+/* 'coffee' 클래스를 가진 요소 중, 형제 요소들 사이에서 홀수 번째(1, 3, 5...)에 해당하는 요소에 적용됩니다. */
+/* 참고: index.html의 <img> 태그에 'coffee' 클래스가 없어서 이 스타일은 현재 적용되지 않습니다. */
+.coffee:nth-child(odd) {
+  /* 요소의 너비를 부모 요소 너비의 20%로 설정합니다. */
+  width: 20%;
+}
+
+/* 'coffee' 클래스를 가진 요소 중, 형제 요소들 사이에서 짝수 번째(2, 4, 6...)에 해당하는 요소에 적용됩니다. */
+/* 참고: index.html의 <img> 태그에 'coffee' 클래스가 없어서 이 스타일은 현재 적용되지 않습니다. */
+.coffee:nth-child(even) {
+  /* 요소의 너비를 부모 요소 너비의 25%로 설정합니다. */
+  width: 25%;
+}
